@@ -1,0 +1,13 @@
+image: python:3.10
+
+jobs:
+  test:
+    script:
+      - pip install -r requirements.txt
+      - python -m pytest
+
+  deploy:
+    only:
+      - main
+    script:
+      - echo "Deployment scripts here"
