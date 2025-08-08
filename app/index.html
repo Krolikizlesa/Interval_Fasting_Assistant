@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-lg-8 mx-auto text-center">
+            <h1 class="display-4 mb-4">Fasting Tracker</h1>
+            <p class="lead">Ваш персональный помощник в интервальном голодании</p>
+
+            <div class="card border-0 shadow mb-5">
+                <div class="card-body p-4">
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="text-primary">
+                                <i class="fas fa-clock fa-3x mb-3"></i>
+                                <h4>Таймер голодания</h4>
+                                <p>Отслеживайте продолжительность вашего голодания</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="text-success">
+                                <i class="fas fa-heartbeat fa-3x mb-3"></i>
+                                <h4>Мониторинг здоровья</h4>
+                                <p>Контролируйте вес, давление и другие показатели</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="text-info">
+                                <i class="fas fa-chart-line fa-3x mb-3"></i>
+                                <h4>Аналитика прогресса</h4>
+                                <p>Визуализируйте ваши результаты и достижения</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header bg-primary text-white">
+                            <h5>Для новых пользователей</h5>
+                        </div>
+                        <div class="card-body">
+                            <p>Присоединяйтесь к сообществу людей, практикующих интервальное голодание.</p>
+                            <p>Начните свой путь к улучшению здоровья уже сегодня!</p>
+                            <a href="{{ url_for('auth.register') }}" class="btn btn-primary btn-lg mt-3">
+                                <i class="fas fa-user-plus me-2"></i>Зарегистрироваться
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header bg-success text-white">
+                            <h5>Для существующих пользователей</h5>
+                        </div>
+                        <div class="card-body">
+                            <p>Продолжайте отслеживать ваше голодание и показатели здоровья.</p>
+                            <p>Войдите в систему, чтобы увидеть ваш прогресс.</p>
+                            <a href="{{ url_for('auth.login') }}" class="btn btn-success btn-lg mt-3">
+                                <i class="fas fa-sign-in-alt me-2"></i>Войти
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-5">
+                <h3>Как это работает?</h3>
+                <div class="row mt-4">
+                    <div class="col-md-3 mb-3">
+                        <div class="card h-100 border-0">
+                            <div class="card-body">
+                                <span class="badge bg-primary rounded-circle p-3 mb-3">1</span>
+                                <h5>Регистрация</h5>
+                                <p>Создайте аккаунт, укажите ваши данные</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <div class="card h-100 border-0">
+                            <div class="card-body">
+                                <span class="badge bg-primary rounded-circle p-3 mb-3">2</span>
+                                <h5>Начните голодание</h5>
+                                <p>Выберите протокол и запустите таймер</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <div class="card h-100 border-0">
+                            <div class="card-body">
+                                <span class="badge bg-primary rounded-circle p-3 mb-3">3</span>
+                                <h5>Отслеживайте здоровье</h5>
+                                <p>Регулярно вносите показатели здоровья</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <div class="card h-100 border-0">
+                            <div class="card-body">
+                                <span class="badge bg-primary rounded-circle p-3 mb-3">4</span>
+                                <h5>Анализируйте прогресс</h5>
+                                <p>Смотрите ваши результаты и улучшения</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
